@@ -4,12 +4,12 @@ A Chrome extension that helps with reading accessibility and language learning b
 
 ## Features
 
-- 📖 **Works on any webpage** - Extracts and tracks text from any website
-- 🎯 **Visual cursor tracking** - Moves along with your reading progress
-- ✅ **Word highlighting** - Highlights words as you read them correctly
-- ❌ **Error detection** - Highlights words in red when read incorrectly
-- 🌐 **Language learning** - Perfect for practicing pronunciation
-- ♿ **Accessibility** - Helps users who struggle with reading
+- -> **Works on any webpage** - Extracts and tracks text from any website
+- -> **Visual cursor tracking** - Moves along with your reading progress
+- -> **Word highlighting** - Highlights words as you read them correctly
+- -> **Error detection** - Highlights words in red when read incorrectly
+- -> **Language learning** - Perfect for practicing pronunciation
+- -> **Accessibility** - Helps users who struggle with reading
 
 ## Installation
 
