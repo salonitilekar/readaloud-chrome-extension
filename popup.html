@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReadAloud</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>📖 ReadAloud</h1>
+      <p class="subtitle">Reading Assistant & Language Learning Tool</p>
+    </div>
+    
+    <div class="controls">
+      <div class="toggle-container">
+        <label class="toggle-label">
+          <span>Enable Reading Assistant</span>
+          <input type="checkbox" id="enableToggle" class="toggle-input">
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+      
+      <div class="status" id="status">
+        <span class="status-indicator" id="statusIndicator"></span>
+        <span id="statusText">Disabled</span>
+      </div>
+    </div>
+
+    <div class="info-section">
+      <h3>How it works:</h3>
+      <ul>
+        <li>📝 Reads text from any webpage</li>
+        <li>🎯 Tracks your reading with a cursor</li>
+        <li>✅ Highlights text as you read</li>
+        <li>❌ Marks errors in red</li>
+      </ul>
+    </div>
+
+    <div class="settings-section" id="settingsSection">
+      <button id="resetBtn" class="btn btn-secondary">Reset Position</button>
+    </div>
+
+    <div class="footer">
+      <p class="note">💡 Make sure to allow microphone permissions when prompted</p>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
+

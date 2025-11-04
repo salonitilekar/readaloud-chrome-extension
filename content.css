@@ -1,0 +1,68 @@
+/* ReadAloud Content Styles */
+
+.readaloud-word {
+  position: relative;
+  display: inline;
+  transition: background-color 0.2s ease;
+}
+
+.readaloud-reading {
+  background-color: rgba(0, 123, 255, 0.3) !important;
+  color: #0066cc !important;
+}
+
+.readaloud-error {
+  background-color: rgba(255, 0, 0, 0.4) !important;
+  color: #cc0000 !important;
+  font-weight: bold !important;
+}
+
+.readaloud-cursor {
+  position: fixed;
+  height: 3px;
+  background: linear-gradient(90deg, #0066cc 0%, #00ccff 100%);
+  border-radius: 2px;
+  pointer-events: none;
+  z-index: 999999;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  animation: pulse 1.5s ease-in-out infinite;
+  display: none;
+  transition: left 0.2s ease, top 0.2s ease, width 0.2s ease;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+/* Ensure text is readable */
+.readaloud-word * {
+  background-color: transparent !important;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideOut {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
